@@ -1,0 +1,21 @@
+deck_maker: create a deck of cards
+shuffle: shuffle deck
+hand_deck: hand 5 cards to each player
+show_dec: shows hand to player with number for each cards
+cahnge_input: user inputs card to change by number
+remove_cards: if the user decided to change hand we will remove the chosen cards away
+hand_new_cards: the user will get new cards according to removed cards
+comuter_turn: first we check flush ,if not we search for duplicates we replace cards without duplicates
+get_winner : we check who won
+
+royal_flush= flush and strait when lowest number is 10
+strait_flush = flush and strait when the starting number is mot 10
+four of a akind = four cards th same
+full_house = 3 the same, 2 the same
+flush = all cards the same shape
+strait = 5 consecutive cards
+three = 3 same cards
+two_pair = two pairs
+pair = two cards the same
+high_card = in case there is no combination we go to highest card
+
